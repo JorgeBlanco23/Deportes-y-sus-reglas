@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deportes y sus Reglas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+        .menu {
+    background-color: #023e8a;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.menu a:hover {
+    background-color: #0077b6;
+}
+        header {
+            background: #0077b6;
+            color: rgb(255, 255, 255);
+            padding: 20px;
+            text-align: center;
+            background-image: url('imagenes/img1.jpg');
+background-size: cover;
+background-position: center;
+        }
+        header .overlay {
+    background-color: rgba(39, 10, 92, 0.5); /* Fondo oscuro semitransparente */
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+.seccion-deporte {
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+    padding: 40px 20px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+}
+
+.seccion-deporte .overlay {
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo oscuro semitransparente */
+    padding: 20px;
+    border-radius: 10px;
+}
+        section {
+            padding: 20px;
+            margin: 10px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+        }
+        h2 {
+            color: #ffffff;
+        }
+        ul {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="menu">
+    <a href="index.html">Inicio</a>
+    <a href="reglas.html">Reglas</a>
+    <a href="galeria.html">Galería</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+    <div class="overlay">
+        <h1>Deportes y sus Reglas Básicas</h1>
+        <p>Explicación breve y reglas principales de algunos deportes populares</p>
+    </div>
+</header>
+
+    <section class="seccion-deporte" style="background-image: url('imagenes/imgboxeo.jpg');">
+    <div class="overlay">
+        <h2>Boxeo</h2>
+        <p>El boxeo es un deporte de combate en el que dos personas luchan usando solo sus puños.</p>
+        <button onclick="toggleRules('reglas-boxeo')">Mostrar/Ocultar reglas</button>
+        <ul id="reglas-boxeo" style="display:none;">
+            <li>No golpear por debajo del cinturón.</li>
+            <li>Se gana por nocaut o por decisión de jueces.</li>
+            <li>El combate se divide en rounds.</li>
+        </ul>
+    </div>
+</section>
+
+    <section class="seccion-deporte" style="background-image: url('imagenes/imgvolleyball.jpg');">
+    <div class="overlay">
+        <h2>Voleibol</h2>
+        <p>Deporte de equipo en el que se enfrentan dos equipos separados por una red.</p>
+        <button onclick="toggleRules('reglas-Voleibol')">Mostrar/Ocultar reglas</button>
+        <ul id="reglas-Voleibol" style="display:none;">
+            <li>Cada equipo tiene 6 jugadores en cancha.</li>
+            <li>Se gana un set al llegar a 25 puntos con diferencia de 2.</li>
+            <li>No se puede dar más de 3 toques antes de pasar el balón.</li>
+        </ul>
+    </section>
+
+    <section class="seccion-deporte" style="background-image: url('imagenes/imgbasquetball.jpg');">
+    <div class="overlay">
+        <h2>Básquetbol</h2>
+        <p>Juego en el que dos equipos intentan encestar el balón en el aro del rival.</p>
+       <button onclick="toggleRules('reglas-Basquetball')">Mostrar/Ocultar reglas</button>
+        <ul id="reglas-Basquetball" style="display:none;">
+            <li>El partido consta de 4 cuartos de 10-12 minutos.</li>
+            <li>Un enceste vale 2 puntos (3 desde larga distancia).</li>
+            <li>No se puede caminar sin botar el balón (pasos).</li>
+        </ul>
+    </section>
+
+    <section class="seccion-deporte" style="background-image: url('imagenes/imgnatacion.jpg');">
+    <div class="overlay">
+        <h2>Natación</h2>
+        <p>Deporte individual que consiste en recorrer una distancia en el agua en el menor tiempo posible.</p>
+        <button onclick="toggleRules('reglas-Natación')">Mostrar/Ocultar reglas</button>
+        <ul id="reglas-Natación" style="display:none;">
+            <li>Existen diferentes estilos: libre, mariposa, espalda y pecho.</li>
+            <li>No se permite empujarse del fondo o paredes salvo en la salida y viraje.</li>
+            <li>Se mide por tiempo.</li>
+        </ul>
+    </section>
+
+    <section class="seccion-deporte" style="background-image: url('imagenes/imgtenis.jpg');">
+    <div class="overlay">
+        <h2>Tenis</h2>
+        <p>Deporte de raqueta en el que dos jugadores (o parejas) se enfrentan golpeando una pelota.</p>
+       <button onclick="toggleRules('reglas-Tenis')">Mostrar/Ocultar reglas</button>
+        <ul id="reglas-Tenis" style="display:none;">
+            <li>El juego se gana por sets (6 juegos con diferencia de 2).</li>
+            <li>La pelota debe botar dentro del área rival.</li>
+            <li>No se pueden dar más de un golpe por turno.</li>
+        </ul>
+    </section>
+
+   <section class="seccion-deporte" style="background-image: url('imagenes/imgamericano.jpg');">
+    <div class="overlay">
+        <h2>Fútbol Americano</h2>
+        <p>Deporte de contacto en el que dos equipos intentan avanzar con el balón para anotar puntos.</p>
+        <button onclick="toggleRules('reglas-Americano')">Mostrar/Ocultar reglas</button>
+        <ul id="reglas-Americano" style="display:none;">
+            <li>El campo mide 100 yardas.</li>
+            <li>Cada equipo tiene 4 intentos para avanzar 10 yardas.</li>
+            <li>Un touchdown vale 6 puntos.</li>
+        </ul>
+    </section>
+
+    <section class="seccion-deporte" style="background-image: url('imagenes/imgfutbol.jpg');">
+    <div class="overlay">
+        <h2>Fútbol</h2>
+        <p>El deporte más popular del mundo, jugado entre dos equipos de 11 jugadores.</p>
+       <button onclick="toggleRules('reglas-Futbol')">Mostrar/Ocultar reglas</button>
+        <ul id="reglas-Futbol" style="display:none;">
+            <li>El partido dura 90 minutos (dos tiempos de 45).</li>
+            <li>El balón no se juega con las manos (salvo el portero).</li>
+            <li>Se gana quien más goles marque.</li>
+        </ul>
+    </section>
+
+        <section class="seccion-deporte" style="background-image: url('imagenes/imggolf.jpg');">
+    <div class="overlay">
+        <h2>Golf</h2>
+        <p>Deporte individual en el que se golpea una pelota con palos para introducirla en hoyos distribuidos en un campo.</p>
+        <button onclick="toggleRules('reglas-Golf')">Mostrar/Ocultar reglas</button>
+        <ul id="reglas-Golf" style="display:none;">
+            <li>El objetivo es completar el recorrido con el menor número de golpes.</li>
+            <li>No se puede mover la pelota una vez en juego, salvo para golpearla.</li>
+            <li>Se juega en turnos y se respeta el orden según la distancia al hoyo.</li>
+        </ul>
+    </section>
+
+   <section class="seccion-deporte" style="background-image: url('imagenes/imgbaseball.jpg');">
+    <div class="overlay">
+        <h2>Béisbol</h2>
+        <p>Juego entre dos equipos donde se golpea una pelota con un bate para recorrer bases y anotar carreras.</p>
+        <button onclick="toggleRules('reglas-Baseball')">Mostrar/Ocultar reglas</button>
+        <ul id="reglas-Baseball" style="display:none;">
+            <li>El equipo defensor tiene nueve jugadores en el campo.</li>
+            <li>Un turno ofensivo termina tras tres outs.</li>
+            <li>Se anotan carreras al recorrer las cuatro bases y llegar al home.</li>
+        </ul>
+    </section>
+
+    <section class="seccion-deporte" style="background-image: url('imagenes/imgarco.jpg');">
+    <div class="overlay">
+        <h2>Tiro con Arco</h2>
+        <p>Disciplina en la que se dispara flechas con arco hacia un blanco para obtener puntos.</p>
+        <button onclick="toggleRules('reglas-Arco')">Mostrar/Ocultar reglas</button>
+        <ul id="reglas-Arco" style="display:none;">
+            <li>Se puntúa según la cercanía al centro del blanco.</li>
+            <li>Se debe mantener una postura y técnica adecuada.</li>
+            <li>Las competiciones se dividen en rondas de disparos.</li>
+        </ul>
+    </section>
+
+    <script>
+    function toggleRules(id) {
+        const rules = document.getElementById(id);
+        if (rules.style.display === "none") {
+            rules.style.display = "block";
+        } else {
+            rules.style.display = "none";
+        }
+    }
+</script>
+
+</body>
+</html>
